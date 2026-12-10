@@ -1,0 +1,8 @@
+# Freeze exact historical source/XML bytes across platforms for SHA256 checks.
+*.py -text
+*.xml -text
+*.json -text
+*.csv -text
+*.npy binary
+*.obj -text
+*.stl binary

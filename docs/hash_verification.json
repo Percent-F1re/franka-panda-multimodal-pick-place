@@ -1,0 +1,52 @@
+{
+  "v64_final_100": {
+    "eval_multimodal_v64.py": true,
+    "online_rollout_v64.py": true,
+    "eval_multimodal_v63.py": true,
+    "online_rollout_v63.py": true,
+    "table_sensor_v62.py": true,
+    "sensor_state_v62.py": true,
+    "online_rollout_v62.py": true,
+    "eval_multimodal_v62.py": true,
+    "tactile_sensor.py": true,
+    "multimodal_tracker.py": true,
+    "eval_multimodal_sac.py": true,
+    "rgbd_policy.py": true,
+    "rgbd_geometry.py": true,
+    "eval_rgbd_sac.py": true
+  },
+  "v651_paired_100": {
+    "eval_multimodal_v65.py": true,
+    "online_rollout_v65.py": true,
+    "return_supervisor_v65.py": true,
+    "eval_multimodal_v64.py": true,
+    "online_rollout_v64.py": true,
+    "online_rollout_v63.py": true,
+    "online_rollout_v62.py": true,
+    "sensor_state_v62.py": true,
+    "rgbd_geometry.py": true,
+    "rgbd_policy.py": true,
+    "envs/panda_dual_controller.py": true
+  },
+  "v651_dr_final_100": {
+    "eval_multimodal_v65.py": true,
+    "online_rollout_v65.py": true,
+    "return_supervisor_v65.py": true,
+    "eval_multimodal_v64.py": true,
+    "online_rollout_v64.py": true,
+    "online_rollout_v63.py": true,
+    "online_rollout_v62.py": true,
+    "sensor_state_v62.py": true,
+    "rgbd_geometry.py": true,
+    "rgbd_policy.py": true,
+    "domain_randomization_v651.py": true,
+    "eval_domain_randomization_v651.py": true,
+    "envs/panda_dual_controller.py": true,
+    "envs/panda_domain_randomization.py": true
+  },
+  "rgbd_dual_main_100": {
+    "rgbd_geometry.py": true,
+    "rgbd_policy.py": true,
+    "eval_rgbd_sac.py": true
+  }
+}

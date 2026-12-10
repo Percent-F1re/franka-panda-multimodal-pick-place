@@ -1,0 +1,918 @@
+[
+  {
+    "controller": "dls",
+    "condition": "clean",
+    "n": 100,
+    "successes": 84,
+    "success_rate": 0.84,
+    "ci_low": 0.7557973061073001,
+    "ci_high": 0.8990471151119509,
+    "gains": 0,
+    "losses": 0,
+    "delta_pp": 0.0,
+    "mcnemar_p_raw": 1.0,
+    "unified_lift_rate": 1.0,
+    "unified_transfer_rate": 1.0,
+    "xy_ok_rate": 0.99,
+    "speed_ok_rate": 1.0,
+    "drift_ok_rate": 1.0,
+    "fingers_released_ok_rate": 0.85,
+    "original_is_success_rate": 0.99,
+    "final_xy_mean_mm": 5.563004859999999,
+    "perception": {}
+  },
+  {
+    "controller": "dls",
+    "condition": "position_velocity",
+    "n": 100,
+    "successes": 86,
+    "success_rate": 0.86,
+    "ci_low": 0.7786281178903642,
+    "ci_high": 0.9147365634006075,
+    "gains": 10,
+    "losses": 8,
+    "delta_pp": 2.0,
+    "mcnemar_p_raw": 0.8145294189453125,
+    "unified_lift_rate": 1.0,
+    "unified_transfer_rate": 1.0,
+    "xy_ok_rate": 1.0,
+    "speed_ok_rate": 1.0,
+    "drift_ok_rate": 1.0,
+    "fingers_released_ok_rate": 0.86,
+    "original_is_success_rate": 1.0,
+    "final_xy_mean_mm": 5.649128559999999,
+    "perception": {
+      "n": 7681,
+      "detected": 7679,
+      "valid": 7681,
+      "coverage": 1.0,
+      "raw_coverage": 0.9997396172373388,
+      "xy_rmse_mm": 0.9358653378256804,
+      "xy_p95_mm": 1.1517162909347773,
+      "xyz_rmse_mm": 1.1150887403665497,
+      "raw_xy_rmse_mm": 0.9359361779141994,
+      "first": {
+        "n": 100,
+        "detected": 100,
+        "valid": 100,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 1.028925418760375,
+        "xy_p95_mm": 1.1021669220785968,
+        "xyz_rmse_mm": 1.189905261887675,
+        "raw_xy_rmse_mm": 1.028925418760375
+      },
+      "held": {
+        "n": 2655,
+        "detected": 2653,
+        "valid": 2655,
+        "coverage": 1.0,
+        "raw_coverage": 0.9992467043314501,
+        "xy_rmse_mm": 0.7735600191134383,
+        "xy_p95_mm": 1.066021525045301,
+        "xyz_rmse_mm": 0.9861914709528777,
+        "raw_xy_rmse_mm": 0.7736728932786885
+      },
+      "prelift": {
+        "n": 4495,
+        "detected": 4495,
+        "valid": 4495,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 0.9168964062352998,
+        "xy_p95_mm": 1.0795965604156335,
+        "xyz_rmse_mm": 1.1044578665827023,
+        "raw_xy_rmse_mm": 0.9168964062352998
+      },
+      "sources": {
+        "rgbd": 7679,
+        "hand_tracking": 2,
+        "last_position": 0,
+        "lost": 0
+      },
+      "axis_bias_mm": [
+        -0.6354587322478655,
+        0.435651899137782,
+        0.6044817768856494
+      ],
+      "velocity_xyz_rmse_m_s": 0.08366253945243012,
+      "flag_metrics": {
+        "table": {
+          "accuracy": 0.9483140216117693,
+          "recall": 1.0,
+          "specificity": 0.8620569840166783
+        },
+        "left": {
+          "accuracy": 0.9537820596276526,
+          "recall": 0.9350694444444444,
+          "specificity": 0.9650072901478859
+        },
+        "right": {
+          "accuracy": 0.9343835438093998,
+          "recall": 0.861170701808152,
+          "specificity": 0.9884563150746944
+        },
+        "lift": {
+          "accuracy": 0.9997396172373388,
+          "recall": 0.9996861268047709,
+          "specificity": 0.9997775305895439
+        },
+        "transfer": {
+          "accuracy": 0.987371436010936,
+          "recall": 1.0,
+          "specificity": 0.9788900979325353
+        }
+      },
+      "episode_bias_axis_rmse_mm": [
+        0.6539564583529714,
+        0.44085324991878566,
+        0.604770166325362
+      ]
+    }
+  },
+  {
+    "controller": "dls",
+    "condition": "full_command",
+    "n": 100,
+    "successes": 79,
+    "success_rate": 0.79,
+    "ci_low": 0.700200311659104,
+    "ci_high": 0.8583434593808454,
+    "gains": 13,
+    "losses": 18,
+    "delta_pp": -5.0,
+    "mcnemar_p_raw": 0.47312965989112854,
+    "unified_lift_rate": 1.0,
+    "unified_transfer_rate": 1.0,
+    "xy_ok_rate": 1.0,
+    "speed_ok_rate": 1.0,
+    "drift_ok_rate": 1.0,
+    "fingers_released_ok_rate": 0.79,
+    "original_is_success_rate": 1.0,
+    "final_xy_mean_mm": 5.737119110000001,
+    "perception": {
+      "n": 8362,
+      "detected": 8359,
+      "valid": 8362,
+      "coverage": 1.0,
+      "raw_coverage": 0.9996412341545085,
+      "xy_rmse_mm": 0.9155582618858541,
+      "xy_p95_mm": 1.10936662500755,
+      "xyz_rmse_mm": 1.0994194081952655,
+      "raw_xy_rmse_mm": 0.9156345339136684,
+      "first": {
+        "n": 100,
+        "detected": 100,
+        "valid": 100,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 1.028925418760375,
+        "xy_p95_mm": 1.1021669220785968,
+        "xyz_rmse_mm": 1.189905261887675,
+        "raw_xy_rmse_mm": 1.028925418760375
+      },
+      "held": {
+        "n": 3121,
+        "detected": 3118,
+        "valid": 3121,
+        "coverage": 1.0,
+        "raw_coverage": 0.9990387696251202,
+        "xy_rmse_mm": 0.7570491193913694,
+        "xy_p95_mm": 1.0578966893393682,
+        "xyz_rmse_mm": 0.9703886552215552,
+        "raw_xy_rmse_mm": 0.7571279384187294
+      },
+      "prelift": {
+        "n": 4522,
+        "detected": 4521,
+        "valid": 4522,
+        "coverage": 1.0,
+        "raw_coverage": 0.9997788589119858,
+        "xy_rmse_mm": 0.9070836458130002,
+        "xy_p95_mm": 1.078171260865203,
+        "xyz_rmse_mm": 1.0968735191184413,
+        "raw_xy_rmse_mm": 0.9071220475052891
+      },
+      "sources": {
+        "rgbd": 8359,
+        "hand_tracking": 3,
+        "last_position": 0,
+        "lost": 0
+      },
+      "axis_bias_mm": [
+        -0.6173363151239162,
+        0.4130463672305197,
+        0.6069946185467779
+      ],
+      "velocity_xyz_rmse_m_s": 0.08890574340060711,
+      "flag_metrics": {
+        "table": {
+          "accuracy": 0.9492944271705334,
+          "recall": 1.0,
+          "specificity": 0.873015873015873
+        },
+        "left": {
+          "accuracy": 0.93422626165989,
+          "recall": 0.8940907793320011,
+          "specificity": 0.963161144268368
+        },
+        "right": {
+          "accuracy": 0.9476201865582397,
+          "recall": 0.8925936048100573,
+          "specificity": 0.9904316393791197
+        },
+        "lift": {
+          "accuracy": 0.9998804113848362,
+          "recall": 0.9997395833333333,
+          "specificity": 1.0
+        },
+        "transfer": {
+          "accuracy": 0.9922267400143506,
+          "recall": 1.0,
+          "specificity": 0.985945945945946
+        }
+      },
+      "episode_bias_axis_rmse_mm": [
+        0.643474539666103,
+        0.4212659686302775,
+        0.6068792102479248
+      ]
+    }
+  },
+  {
+    "controller": "dls",
+    "condition": "full_zero",
+    "n": 100,
+    "successes": 71,
+    "success_rate": 0.71,
+    "ci_low": 0.6146110882442916,
+    "ci_high": 0.7898516425087753,
+    "gains": 10,
+    "losses": 23,
+    "delta_pp": -13.0,
+    "mcnemar_p_raw": 0.03508203336969018,
+    "unified_lift_rate": 1.0,
+    "unified_transfer_rate": 1.0,
+    "xy_ok_rate": 0.99,
+    "speed_ok_rate": 1.0,
+    "drift_ok_rate": 1.0,
+    "fingers_released_ok_rate": 0.72,
+    "original_is_success_rate": 0.99,
+    "final_xy_mean_mm": 6.167604710000001,
+    "perception": {
+      "n": 8824,
+      "detected": 8800,
+      "valid": 8811,
+      "coverage": 0.9985267452402539,
+      "raw_coverage": 0.9972801450589301,
+      "xy_rmse_mm": 0.9517699219132494,
+      "xy_p95_mm": 1.156921914891761,
+      "xyz_rmse_mm": 1.1392044479844068,
+      "raw_xy_rmse_mm": 0.9245677062139002,
+      "first": {
+        "n": 100,
+        "detected": 100,
+        "valid": 100,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 1.028925418760375,
+        "xy_p95_mm": 1.1021669220785968,
+        "xyz_rmse_mm": 1.189905261887675,
+        "raw_xy_rmse_mm": 1.028925418760375
+      },
+      "held": {
+        "n": 3110,
+        "detected": 3105,
+        "valid": 3110,
+        "coverage": 1.0,
+        "raw_coverage": 0.9983922829581994,
+        "xy_rmse_mm": 0.7674285521495168,
+        "xy_p95_mm": 1.0482282959952878,
+        "xyz_rmse_mm": 0.9773284400070447,
+        "raw_xy_rmse_mm": 0.7674368795814951
+      },
+      "prelift": {
+        "n": 4524,
+        "detected": 4523,
+        "valid": 4524,
+        "coverage": 1.0,
+        "raw_coverage": 0.9997789566755084,
+        "xy_rmse_mm": 0.9105867283938835,
+        "xy_p95_mm": 1.079738472323508,
+        "xyz_rmse_mm": 1.0996238139687882,
+        "raw_xy_rmse_mm": 0.9106033888992094
+      },
+      "sources": {
+        "rgbd": 8800,
+        "hand_tracking": 5,
+        "last_position": 6,
+        "lost": 13
+      },
+      "axis_bias_mm": [
+        -0.6360717349100516,
+        0.39995235937953266,
+        0.6073206593308556
+      ],
+      "velocity_xyz_rmse_m_s": 0.08762804737527073,
+      "flag_metrics": {
+        "table": {
+          "accuracy": 0.9507433889456361,
+          "recall": 1.0,
+          "specificity": 0.870020964360587
+        },
+        "left": {
+          "accuracy": 0.9418908182953126,
+          "recall": 0.9035341830822712,
+          "specificity": 0.966598245941407
+        },
+        "right": {
+          "accuracy": 0.947906026557712,
+          "recall": 0.8864688265722842,
+          "specificity": 0.9918256130790191
+        },
+        "lift": {
+          "accuracy": 0.999886505504483,
+          "recall": 1.0,
+          "specificity": 0.9997789566755084
+        },
+        "transfer": {
+          "accuracy": 0.992849846782431,
+          "recall": 1.0,
+          "specificity": 0.9863872082973206
+        }
+      },
+      "episode_bias_axis_rmse_mm": [
+        0.6477151836182906,
+        0.420781085585648,
+        0.609368727377225
+      ]
+    }
+  },
+  {
+    "controller": "dls",
+    "condition": "full_kf",
+    "n": 100,
+    "successes": 83,
+    "success_rate": 0.83,
+    "ci_low": 0.7445199523239914,
+    "ci_high": 0.8910643388593993,
+    "gains": 8,
+    "losses": 9,
+    "delta_pp": -1.0,
+    "mcnemar_p_raw": 1.0,
+    "unified_lift_rate": 0.96,
+    "unified_transfer_rate": 0.96,
+    "xy_ok_rate": 0.96,
+    "speed_ok_rate": 1.0,
+    "drift_ok_rate": 1.0,
+    "fingers_released_ok_rate": 0.87,
+    "original_is_success_rate": 0.96,
+    "final_xy_mean_mm": 9.23716153,
+    "perception": {
+      "n": 9903,
+      "detected": 9894,
+      "valid": 9902,
+      "coverage": 0.9998990204988387,
+      "raw_coverage": 0.9990911844895486,
+      "xy_rmse_mm": 0.9240067097505045,
+      "xy_p95_mm": 1.1608091167560226,
+      "xyz_rmse_mm": 1.1084231402617613,
+      "raw_xy_rmse_mm": 0.9112932657134176,
+      "first": {
+        "n": 100,
+        "detected": 100,
+        "valid": 100,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 1.028925418760375,
+        "xy_p95_mm": 1.1021669220785968,
+        "xyz_rmse_mm": 1.189905261887675,
+        "raw_xy_rmse_mm": 1.028925418760375
+      },
+      "held": {
+        "n": 2596,
+        "detected": 2592,
+        "valid": 2596,
+        "coverage": 1.0,
+        "raw_coverage": 0.9984591679506933,
+        "xy_rmse_mm": 0.8000166793546792,
+        "xy_p95_mm": 1.0603050957132374,
+        "xyz_rmse_mm": 1.0126456158655524,
+        "raw_xy_rmse_mm": 0.762960091915955
+      },
+      "prelift": {
+        "n": 6807,
+        "detected": 6799,
+        "valid": 6806,
+        "coverage": 0.9998530924048773,
+        "raw_coverage": 0.9988247392390187,
+        "xy_rmse_mm": 0.9101105186765336,
+        "xy_p95_mm": 1.1093316463528857,
+        "xyz_rmse_mm": 1.1014055990672502,
+        "raw_xy_rmse_mm": 0.8911946190472659
+      },
+      "sources": {
+        "rgbd": 9894,
+        "hand_tracking": 1,
+        "last_position": 7,
+        "lost": 1
+      },
+      "axis_bias_mm": [
+        -0.5953565276377994,
+        0.4395671513859929,
+        0.6028470438501672
+      ],
+      "velocity_xyz_rmse_m_s": 0.07539978091576365,
+      "flag_metrics": {
+        "table": {
+          "accuracy": 0.952029892950919,
+          "recall": 1.0,
+          "specificity": 0.831081081081081
+        },
+        "left": {
+          "accuracy": 0.924055746313876,
+          "recall": 0.8292226038089291,
+          "specificity": 0.9693984176742797
+        },
+        "right": {
+          "accuracy": 0.9194102201575439,
+          "recall": 0.7975194692817998,
+          "specificity": 0.985081585081585
+        },
+        "lift": {
+          "accuracy": 1.0,
+          "recall": 1.0,
+          "specificity": 1.0
+        },
+        "transfer": {
+          "accuracy": 0.9935366592607554,
+          "recall": 0.9996655518394649,
+          "specificity": 0.9908854166666666
+        }
+      },
+      "episode_bias_axis_rmse_mm": [
+        0.6560703571452903,
+        0.43389965477019843,
+        0.603972346462107
+      ]
+    }
+  },
+  {
+    "controller": "osc",
+    "condition": "clean",
+    "n": 100,
+    "successes": 81,
+    "success_rate": 0.81,
+    "ci_low": 0.722211546209359,
+    "ci_high": 0.8748524849023112,
+    "gains": 0,
+    "losses": 0,
+    "delta_pp": 0.0,
+    "mcnemar_p_raw": 1.0,
+    "unified_lift_rate": 0.99,
+    "unified_transfer_rate": 0.99,
+    "xy_ok_rate": 0.95,
+    "speed_ok_rate": 1.0,
+    "drift_ok_rate": 1.0,
+    "fingers_released_ok_rate": 0.86,
+    "original_is_success_rate": 0.95,
+    "final_xy_mean_mm": 14.457208899999998,
+    "perception": {}
+  },
+  {
+    "controller": "osc",
+    "condition": "position_velocity",
+    "n": 100,
+    "successes": 88,
+    "success_rate": 0.88,
+    "ci_low": 0.8018790057328883,
+    "ci_high": 0.9300059356298042,
+    "gains": 14,
+    "losses": 7,
+    "delta_pp": 7.0,
+    "mcnemar_p_raw": 0.18924713134765625,
+    "unified_lift_rate": 1.0,
+    "unified_transfer_rate": 1.0,
+    "xy_ok_rate": 0.93,
+    "speed_ok_rate": 1.0,
+    "drift_ok_rate": 1.0,
+    "fingers_released_ok_rate": 0.95,
+    "original_is_success_rate": 0.93,
+    "final_xy_mean_mm": 15.917900439999999,
+    "perception": {
+      "n": 11481,
+      "detected": 11478,
+      "valid": 11481,
+      "coverage": 1.0,
+      "raw_coverage": 0.9997386987196237,
+      "xy_rmse_mm": 1.015128148065498,
+      "xy_p95_mm": 1.1818106703586988,
+      "xyz_rmse_mm": 1.18119806002761,
+      "raw_xy_rmse_mm": 1.0140210822448026,
+      "first": {
+        "n": 100,
+        "detected": 100,
+        "valid": 100,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 1.028925418760375,
+        "xy_p95_mm": 1.1021669220785968,
+        "xyz_rmse_mm": 1.189905261887675,
+        "raw_xy_rmse_mm": 1.028925418760375
+      },
+      "held": {
+        "n": 1897,
+        "detected": 1897,
+        "valid": 1897,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 0.8306019040367107,
+        "xy_p95_mm": 1.0649954029510078,
+        "xyz_rmse_mm": 1.0357835988990034,
+        "raw_xy_rmse_mm": 0.8306019040367107
+      },
+      "prelift": {
+        "n": 3588,
+        "detected": 3588,
+        "valid": 3588,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 0.9424324406777594,
+        "xy_p95_mm": 1.0781639238418568,
+        "xyz_rmse_mm": 1.1273784995034548,
+        "raw_xy_rmse_mm": 0.9424324406777594
+      },
+      "sources": {
+        "rgbd": 11478,
+        "hand_tracking": 0,
+        "last_position": 3,
+        "lost": 0
+      },
+      "axis_bias_mm": [
+        -0.7830732684313308,
+        0.5107128639773418,
+        0.6015319687612457
+      ],
+      "velocity_xyz_rmse_m_s": 0.07143054370878943,
+      "flag_metrics": {
+        "table": {
+          "accuracy": 0.9688180472084313,
+          "recall": 1.0,
+          "specificity": 0.8307328605200945
+        },
+        "left": {
+          "accuracy": 0.9483494469122898,
+          "recall": 0.798469387755102,
+          "specificity": 0.9869646182495344
+        },
+        "right": {
+          "accuracy": 0.9540980750805679,
+          "recall": 0.8004905968928864,
+          "specificity": 0.99568345323741
+        },
+        "lift": {
+          "accuracy": 0.999912899573208,
+          "recall": 0.9998733054605347,
+          "specificity": 1.0
+        },
+        "transfer": {
+          "accuracy": 0.9923351624422959,
+          "recall": 0.9998714652956299,
+          "specificity": 0.9764928397730344
+        }
+      },
+      "episode_bias_axis_rmse_mm": [
+        0.7616434346749876,
+        0.4715842376897674,
+        0.6087070997925375
+      ]
+    }
+  },
+  {
+    "controller": "osc",
+    "condition": "full_command",
+    "n": 100,
+    "successes": 54,
+    "success_rate": 0.54,
+    "ci_low": 0.4426486032336849,
+    "ci_high": 0.6343919169097565,
+    "gains": 13,
+    "losses": 40,
+    "delta_pp": -27.0,
+    "mcnemar_p_raw": 0.0002685401188191605,
+    "unified_lift_rate": 0.81,
+    "unified_transfer_rate": 0.7,
+    "xy_ok_rate": 0.62,
+    "speed_ok_rate": 0.99,
+    "drift_ok_rate": 0.98,
+    "fingers_released_ok_rate": 0.97,
+    "original_is_success_rate": 0.6,
+    "final_xy_mean_mm": 43.66832871,
+    "perception": {
+      "n": 31337,
+      "detected": 30806,
+      "valid": 31064,
+      "coverage": 0.9912882535022497,
+      "raw_coverage": 0.9830551743944858,
+      "xy_rmse_mm": 1.0272892865736456,
+      "xy_p95_mm": 1.1665950208479159,
+      "xyz_rmse_mm": 1.208647656767352,
+      "raw_xy_rmse_mm": 0.9205055546046048,
+      "first": {
+        "n": 100,
+        "detected": 100,
+        "valid": 100,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 1.028925418760375,
+        "xy_p95_mm": 1.1021669220785968,
+        "xyz_rmse_mm": 1.189905261887675,
+        "raw_xy_rmse_mm": 1.028925418760375
+      },
+      "held": {
+        "n": 2072,
+        "detected": 2054,
+        "valid": 2072,
+        "coverage": 1.0,
+        "raw_coverage": 0.9913127413127413,
+        "xy_rmse_mm": 0.7603742075974649,
+        "xy_p95_mm": 1.0670683036501338,
+        "xyz_rmse_mm": 1.0277666266478858,
+        "raw_xy_rmse_mm": 0.7541046260564707
+      },
+      "prelift": {
+        "n": 15486,
+        "detected": 15300,
+        "valid": 15428,
+        "coverage": 0.9962546816479401,
+        "raw_coverage": 0.9879891514916699,
+        "xy_rmse_mm": 0.9119259452729506,
+        "xy_p95_mm": 1.1643621550055328,
+        "xyz_rmse_mm": 1.1180612116774098,
+        "raw_xy_rmse_mm": 0.8235467149260679
+      },
+      "sources": {
+        "rgbd": 30806,
+        "hand_tracking": 18,
+        "last_position": 240,
+        "lost": 273
+      },
+      "axis_bias_mm": [
+        -0.6003761038635455,
+        0.4299116588160032,
+        0.607545317748529
+      ],
+      "velocity_xyz_rmse_m_s": 0.04880583821094493,
+      "flag_metrics": {
+        "table": {
+          "accuracy": 0.974633015709503,
+          "recall": 0.9998603839441536,
+          "specificity": 0.6752278376139188
+        },
+        "left": {
+          "accuracy": 0.8902588204996137,
+          "recall": 0.45608521040684474,
+          "specificity": 0.9883964163081659
+        },
+        "right": {
+          "accuracy": 0.8835951583826938,
+          "recall": 0.43834664814171587,
+          "specificity": 0.9849047656682209
+        },
+        "lift": {
+          "accuracy": 0.9999034251867113,
+          "recall": 1.0,
+          "specificity": 0.9998055483536428
+        },
+        "transfer": {
+          "accuracy": 0.9990664434715426,
+          "recall": 0.9994646680942184,
+          "specificity": 0.9986972704714641
+        }
+      },
+      "episode_bias_axis_rmse_mm": [
+        0.6657862149878871,
+        0.418269056977987,
+        0.6082812509298775
+      ]
+    }
+  },
+  {
+    "controller": "osc",
+    "condition": "full_zero",
+    "n": 100,
+    "successes": 51,
+    "success_rate": 0.51,
+    "ci_low": 0.41348011934027423,
+    "ci_high": 0.6057800106955862,
+    "gains": 13,
+    "losses": 43,
+    "delta_pp": -30.0,
+    "mcnemar_p_raw": 7.333218396948782e-05,
+    "unified_lift_rate": 0.87,
+    "unified_transfer_rate": 0.72,
+    "xy_ok_rate": 0.57,
+    "speed_ok_rate": 0.99,
+    "drift_ok_rate": 0.98,
+    "fingers_released_ok_rate": 0.96,
+    "original_is_success_rate": 0.57,
+    "final_xy_mean_mm": 43.242249040000004,
+    "perception": {
+      "n": 33543,
+      "detected": 32634,
+      "valid": 32853,
+      "coverage": 0.9794293891422949,
+      "raw_coverage": 0.9729004561309365,
+      "xy_rmse_mm": 1.0694511023231676,
+      "xy_p95_mm": 1.1274271689347533,
+      "xyz_rmse_mm": 1.2459550091405254,
+      "raw_xy_rmse_mm": 0.9480937762214949,
+      "first": {
+        "n": 100,
+        "detected": 100,
+        "valid": 100,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 1.028925418760375,
+        "xy_p95_mm": 1.1021669220785968,
+        "xyz_rmse_mm": 1.189905261887675,
+        "raw_xy_rmse_mm": 1.028925418760375
+      },
+      "held": {
+        "n": 2261,
+        "detected": 2253,
+        "valid": 2259,
+        "coverage": 0.9991154356479434,
+        "raw_coverage": 0.9964617425917736,
+        "xy_rmse_mm": 0.8014518520028602,
+        "xy_p95_mm": 1.0286252858617386,
+        "xyz_rmse_mm": 1.0061597917914062,
+        "raw_xy_rmse_mm": 0.7532511979064662
+      },
+      "prelift": {
+        "n": 12641,
+        "detected": 12361,
+        "valid": 12400,
+        "coverage": 0.9809350526065975,
+        "raw_coverage": 0.9778498536508188,
+        "xy_rmse_mm": 0.878015004824395,
+        "xy_p95_mm": 1.136502286769942,
+        "xyz_rmse_mm": 1.1038984854895435,
+        "raw_xy_rmse_mm": 0.8531535405818244
+      },
+      "sources": {
+        "rgbd": 32634,
+        "hand_tracking": 6,
+        "last_position": 213,
+        "lost": 690
+      },
+      "axis_bias_mm": [
+        -0.6684536885565948,
+        0.41511914359207625,
+        0.602866290958488
+      ],
+      "velocity_xyz_rmse_m_s": 0.04938352615648297,
+      "flag_metrics": {
+        "table": {
+          "accuracy": 0.9783277021885368,
+          "recall": 0.9999009377889314,
+          "specificity": 0.7240171272868821
+        },
+        "left": {
+          "accuracy": 0.9056402763826743,
+          "recall": 0.4944563662374821,
+          "specificity": 0.9899856938483548
+        },
+        "right": {
+          "accuracy": 0.9150762487444069,
+          "recall": 0.5239105283455457,
+          "specificity": 0.9883977301478295
+        },
+        "lift": {
+          "accuracy": 0.9999695613794782,
+          "recall": 1.0,
+          "specificity": 0.9999193548387096
+        },
+        "transfer": {
+          "accuracy": 0.982406477338447,
+          "recall": 0.9713035779386491,
+          "specificity": 0.9980222677995898
+        }
+      },
+      "episode_bias_axis_rmse_mm": [
+        0.6964603477009557,
+        0.40766896319741164,
+        0.6057644871027063
+      ]
+    }
+  },
+  {
+    "controller": "osc",
+    "condition": "full_kf",
+    "n": 100,
+    "successes": 66,
+    "success_rate": 0.66,
+    "ci_low": 0.562777288547249,
+    "ci_high": 0.7453847920265163,
+    "gains": 12,
+    "losses": 27,
+    "delta_pp": -15.0,
+    "mcnemar_p_raw": 0.023702702470473014,
+    "unified_lift_rate": 0.75,
+    "unified_transfer_rate": 0.75,
+    "xy_ok_rate": 0.69,
+    "speed_ok_rate": 1.0,
+    "drift_ok_rate": 0.99,
+    "fingers_released_ok_rate": 0.95,
+    "original_is_success_rate": 0.68,
+    "final_xy_mean_mm": 34.72862001000001,
+    "perception": {
+      "n": 24770,
+      "detected": 24037,
+      "valid": 24246,
+      "coverage": 0.9788453774727492,
+      "raw_coverage": 0.970407751312071,
+      "xy_rmse_mm": 1.1438726065207552,
+      "xy_p95_mm": 1.1657779533436623,
+      "xyz_rmse_mm": 1.3172698929418802,
+      "raw_xy_rmse_mm": 0.8950233949792423,
+      "first": {
+        "n": 100,
+        "detected": 100,
+        "valid": 100,
+        "coverage": 1.0,
+        "raw_coverage": 1.0,
+        "xy_rmse_mm": 1.028925418760375,
+        "xy_p95_mm": 1.1021669220785968,
+        "xyz_rmse_mm": 1.189905261887675,
+        "raw_xy_rmse_mm": 1.028925418760375
+      },
+      "held": {
+        "n": 2017,
+        "detected": 2002,
+        "valid": 2016,
+        "coverage": 0.9995042141794744,
+        "raw_coverage": 0.992563212692117,
+        "xy_rmse_mm": 0.764426646049218,
+        "xy_p95_mm": 1.026999968579268,
+        "xyz_rmse_mm": 1.0054112247801907,
+        "raw_xy_rmse_mm": 0.7130461504170049
+      },
+      "prelift": {
+        "n": 18534,
+        "detected": 18192,
+        "valid": 18347,
+        "coverage": 0.9899104348764433,
+        "raw_coverage": 0.9815474263515701,
+        "xy_rmse_mm": 0.952054028711593,
+        "xy_p95_mm": 1.1657779533436623,
+        "xyz_rmse_mm": 1.1676244206660988,
+        "raw_xy_rmse_mm": 0.8739852884230869
+      },
+      "sources": {
+        "rgbd": 24037,
+        "hand_tracking": 24,
+        "last_position": 185,
+        "lost": 524
+      },
+      "axis_bias_mm": [
+        -0.4998077084576563,
+        0.44967609116001095,
+        0.6185505245858863
+      ],
+      "velocity_xyz_rmse_m_s": 0.051373180894073896,
+      "flag_metrics": {
+        "table": {
+          "accuracy": 0.9713354780169925,
+          "recall": 0.9999088298308794,
+          "specificity": 0.6998700736249459
+        },
+        "left": {
+          "accuracy": 0.895487915532459,
+          "recall": 0.5841282727826264,
+          "specificity": 0.974895180909985
+        },
+        "right": {
+          "accuracy": 0.8558525117545162,
+          "recall": 0.48804780876494025,
+          "specificity": 0.9643238624225593
+        },
+        "lift": {
+          "accuracy": 0.9999587560834777,
+          "recall": 1.0,
+          "specificity": 0.9999454951763231
+        },
+        "transfer": {
+          "accuracy": 0.9974016332590943,
+          "recall": 1.0,
+          "specificity": 0.9965933055750824
+        }
+      },
+      "episode_bias_axis_rmse_mm": [
+        0.6290252185885784,
+        0.44193406373988064,
+        0.6147735094539714
+      ]
+    }
+  }
+]

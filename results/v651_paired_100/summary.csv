@@ -1,0 +1,5 @@
+﻿controller,condition,n,successes,success_rate,ci_low,ci_high,online_successes,confirmed_and_audited,home_successes,pick_place_return_successes,overload_aborts,overload_episodes,mean_peak_table_force_n,audit_complete
+dls,v64_baseline,100,63,0.63,0.5322052958094291,0.7181763946567546,57,56,,,25,25,43.140818597971844,75
+dls,v65_return,100,96,0.96,0.9016292856411208,0.9843366960084523,96,96,96,96,4,4,10.986803017476948,96
+osc,v64_baseline,100,88,0.88,0.8018790057328857,0.9300059356298052,78,78,,,0,0,12.521485999321003,100
+osc,v65_return,100,92,0.92,0.8500189229905127,0.9589065385156194,92,92,92,92,0,0,9.301667430691044,92

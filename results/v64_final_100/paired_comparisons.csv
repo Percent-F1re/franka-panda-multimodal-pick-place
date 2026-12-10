@@ -1,0 +1,17 @@
+﻿family,base_controller,base_mode,other_controller,other_mode,endpoint,n,base_successes,other_successes,both_success,both_failure,gains,losses,delta_pp,mcnemar_p_raw,mcnemar_p_holm
+observation,dls,clean,dls,multimodal_full,unified_success,100,82,90,77,5,13,5,8.0,0.09625244140625,0.385009765625
+observation,dls,clean_guarded,dls,multimodal_guarded,unified_success,100,64,69,58,25,11,6,5.0,0.332305908203125,0.996917724609375
+guard,dls,clean,dls,clean_guarded,unified_success,100,82,64,64,18,0,18,-18.0,7.62939453125e-06,2.288818359375e-05
+guard,dls,multimodal_full,dls,multimodal_guarded,unified_success,100,90,69,69,10,0,21,-21.0,9.5367431640625e-07,3.814697265625e-06
+guard_confirmed,dls,multimodal_full,dls,multimodal_guarded,confirmed_and_audited,100,59,58,58,41,0,1,-1.0,1.0,1.0
+observation,osc,clean,osc,multimodal_full,unified_success,100,91,89,83,3,6,8,-2.0,0.79052734375,1.0
+observation,osc,clean_guarded,osc,multimodal_guarded,unified_success,100,91,89,83,3,6,8,-2.0,0.79052734375,1.0
+guard,osc,clean,osc,clean_guarded,unified_success,100,91,91,91,9,0,0,0.0,1.0,1.0
+guard,osc,multimodal_full,osc,multimodal_guarded,unified_success,100,89,89,89,11,0,0,0.0,1.0,1.0
+guard_confirmed,osc,multimodal_full,osc,multimodal_guarded,confirmed_and_audited,100,83,83,83,17,0,0,0.0,1.0,1.0
+controller,dls,clean,osc,clean,unified_success,100,82,91,77,4,14,5,9.0,0.063568115234375,0.12713623046875
+controller,dls,multimodal_full,osc,multimodal_full,unified_success,100,90,89,80,1,9,10,-1.0,1.0,1.0
+controller,dls,clean_guarded,osc,clean_guarded,unified_success,100,64,91,61,6,30,3,27.0,1.4011748135089874e-06,5.60469925403595e-06
+controller,dls,multimodal_guarded,osc,multimodal_guarded,unified_success,100,69,89,62,4,27,7,20.0,0.0008213953115046024,0.0024641859345138073
+controller_confirmed,dls,multimodal_full,osc,multimodal_full,confirmed_and_audited,100,59,83,53,11,30,6,24.0,6.960169412195683e-05,8.25151801109314e-05
+controller_confirmed,dls,multimodal_guarded,osc,multimodal_guarded,confirmed_and_audited,100,58,83,52,11,31,6,25.0,4.12575900554657e-05,8.25151801109314e-05

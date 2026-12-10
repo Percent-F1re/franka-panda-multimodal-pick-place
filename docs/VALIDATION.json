@@ -1,0 +1,22 @@
+{
+  "unit_tests_total": 103,
+  "unit_tests_passed": 101,
+  "unit_tests_skipped": 2,
+  "native_closed_loop_tested": false,
+  "source_hash_checks": 42,
+  "source_hash_all_match": true,
+  "derived_xml_hash_checks": 4,
+  "derived_xml_hash_all_match": true,
+  "design_only_matches_archived_design": true,
+  "episode_counts": {
+    "rgbd_dual_main_100": 1000,
+    "v64_final_100": 800,
+    "v651_paired_100": 400,
+    "v651_dr_final_100": 1400
+  },
+  "figures_generated": 5,
+  "excluded_uploaded_paths": 90,
+  "checkpoint_included": false,
+  "missing_original_media": "Restore existing assets/demos and original V3 files from current GitHub/local copy.",
+  "new_rgbd_recorder": "Syntax and CLI help checked; native recording not run."
+}

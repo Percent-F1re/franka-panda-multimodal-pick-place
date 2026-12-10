@@ -1,0 +1,68 @@
+{
+  "settings": {
+    "phase": "eval",
+    "out": "results/rgbd_dual_main_100",
+    "model": "models/sac_pickplace_best.zip",
+    "controller": "both",
+    "episodes": 100,
+    "seed": 42000,
+    "width": 320,
+    "height": 240,
+    "color": "blue",
+    "modes": "clean,position_velocity,full_command,full_zero,full_kf",
+    "appearance": "{}",
+    "physics": "{}",
+    "save_physics_traces": true
+  },
+  "model_sha256": "a53c08aa014630de807dffb376e04dc2a185fccb42ea6d5fcdaf1e7969ae9d5f",
+  "source_sha256": {
+    "PandaDualControllerEnv": "34ddd0b4ee979ebb562d52ed20ba5fa81ad83b6da8c156a37ff8991834fa47b9",
+    "eval_one": "333fea05ccefb5003ea11023e1a2a9ed87222abe8e1965d37a6c837cc081c6cb",
+    "BenchmarkRules": "ee47887f1d23e1f55bef8d82d5f0b5245d2efedcfe9f8e456d12ba075e0b4d7b",
+    "load_legacy_sac": "6494230cc436556007b1f2ee7c695caf892c0d1c6bddf84b495911ff74c7a0b5"
+  },
+  "rules": {
+    "min_lift_mm": 40.0,
+    "min_transfer_mm": 35.0,
+    "xy_tol_mm": 20.0,
+    "z_tol_mm": 10.0,
+    "speed_tol_m_s": 0.03,
+    "drift_tol_mm": 10.0,
+    "event_dwell_s": 0.12,
+    "post_observation_s": 1.0,
+    "drift_window_s": 0.6
+  },
+  "camera": {
+    "lookat": [
+      0.58,
+      0.03,
+      0.47
+    ],
+    "distance": 0.72,
+    "az_el": [
+      [
+        90,
+        -48
+      ],
+      [
+        210,
+        -55
+      ]
+    ]
+  },
+  "patch_sha256": {
+    "rgbd_geometry.py": "9cdf6a618ff7298b8cd6d271ba60b69dbdfc1543f333aa1b7181d37895ba55f6",
+    "rgbd_policy.py": "80b055d04100d4202d84515c77ce8c271875386afcf9fe74bf1b0e74e13ec697",
+    "eval_rgbd_sac.py": "f38af836a3a2fe09a1b955a041bfd76461eb758db1b1ab3c78eab8590fcf6c5d"
+  },
+  "mujoco": "3.9.0",
+  "opencv": "4.11.0",
+  "modes": [
+    "clean",
+    "position_velocity",
+    "full_command",
+    "full_zero",
+    "full_kf"
+  ],
+  "complete": true
+}

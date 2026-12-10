@@ -1,0 +1,82 @@
+{
+  "version": "6.5.1",
+  "complete": true,
+  "cli": {
+    "controller": "both",
+    "reference": null,
+    "seeds": null,
+    "seed": 680000,
+    "episodes": 100,
+    "model": null,
+    "out": "results/v651_paired_100",
+    "video": false,
+    "monitor_only": false
+  },
+  "settings": {
+    "model": "models/sac_pickplace_best.zip",
+    "width": 320,
+    "height": 240,
+    "color": "blue",
+    "force_on": 0.2,
+    "force_off": 0.1,
+    "site_margin_mm": 1.5,
+    "table_on": 0.1,
+    "table_off": 0.05,
+    "table_half_depth_mm": 3.0,
+    "table_force_limit_n": 100.0,
+    "force_consecutive": 2,
+    "release_contact_threshold_n": 0.01
+  },
+  "return_settings": {
+    "release_samples": 2,
+    "opening_m": 0.045,
+    "open_command_frac": 0.65,
+    "release_speed_m_s": 0.2,
+    "retreat_m": 0.08,
+    "retreat_speed_m_s": 0.05,
+    "return_speed_m_s": 0.1,
+    "max_reference_lead_m": 0.015,
+    "home_tol_m": 0.005,
+    "home_speed_m_s": 0.01,
+    "settle_samples": 3,
+    "return_timeout_s": 15.0,
+    "hand_envelope_m": 0.13,
+    "descent_clearance_m": 0.02
+  },
+  "rules": {
+    "min_lift_mm": 40.0,
+    "min_transfer_mm": 35.0,
+    "xy_tol_mm": 20.0,
+    "z_tol_mm": 10.0,
+    "speed_tol_m_s": 0.03,
+    "drift_tol_mm": 10.0,
+    "event_dwell_s": 0.12,
+    "post_observation_s": 1.0,
+    "drift_window_s": 0.6
+  },
+  "model_sha256": "a53c08aa014630de807dffb376e04dc2a185fccb42ea6d5fcdaf1e7969ae9d5f",
+  "xml_sha256": {
+    "base_scene": "89936daad4973283071900f46550c8ca8fb26503ba818b6f4fdda4ed7144dd72",
+    "base_robot": "2d11bfa0e2840195ffb053020e4f05e6bc4ca4397892be133453bac0f343d636",
+    "scene": "d3dbcfba0e46ca01957ff23c9e07b642b3ee5492b2ebbf3e78003c554b0cb9f0",
+    "robot": "80b3eb4950b8ece3c58fef830cd230545b5780f62b0351cb75eb326f5e2938e1"
+  },
+  "source_sha256": {
+    "eval_multimodal_v65.py": "2ef76723e01652f131eb56077c79c130065b7de6acdf3e120bc6d45e4039f251",
+    "online_rollout_v65.py": "3c8d4cdae3b26f1373228175ba8d5f6342cbbae545a276b075e83d6117de2e47",
+    "return_supervisor_v65.py": "770e7c2edf518834ca14977db01d5b14620b74671ae8a7f8ccade429b9132ed0",
+    "eval_multimodal_v64.py": "9976716622adbed7a5419ff091d7d47b852b033369e95331579d667759377171",
+    "online_rollout_v64.py": "48bf875c94297c5b85120496d0f58649ae8576ccbaaec9143295f50e03ca6d7c",
+    "online_rollout_v63.py": "760b681f33badb5c340493b8e6bc29504c89c978538b12701b7678b21cd252ac",
+    "online_rollout_v62.py": "9675d2673b4f3088b6eb16f088692e5fa6bef89219390474a35d63da8d9f02f8",
+    "sensor_state_v62.py": "57ae160e33d100e6d8ac9a90a96f452b42c179dc4c6583921ddc38561d44067b",
+    "rgbd_geometry.py": "9cdf6a618ff7298b8cd6d271ba60b69dbdfc1543f333aa1b7181d37895ba55f6",
+    "rgbd_policy.py": "80b055d04100d4202d84515c77ce8c271875386afcf9fe74bf1b0e74e13ec697"
+  },
+  "env_sha256": "34ddd0b4ee979ebb562d52ed20ba5fa81ad83b6da8c156a37ff8991834fa47b9",
+  "mujoco": "3.9.0",
+  "opencv": "4.11.0",
+  "python": "3.11.18",
+  "MUJOCO_GL": "wgl",
+  "scope": "simulation only; V6.5.1 changes task protocol by adding return before final audit"
+}

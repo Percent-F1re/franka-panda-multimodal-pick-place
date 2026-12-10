@@ -1,0 +1,5 @@
+﻿controller,endpoint,gains,losses,delta_pp,mcnemar_p_raw
+dls,unified_success,33,0,33.0,2.3283064365386963e-10
+dls,confirmed_and_audited,40,0,40.0,1.8189894035458565e-12
+osc,unified_success,4,0,4.0,0.125
+osc,confirmed_and_audited,14,0,14.0,0.0001220703125
